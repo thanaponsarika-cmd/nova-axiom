@@ -1,0 +1,15 @@
+{
+  "name": "nova-axiom-server",
+  "version": "1.0.0",
+  "description": "Nova - Axiom Capital LINE Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^8.0.0",
+    "@anthropic-ai/sdk": "^0.27.0",
+    "express": "^4.18.2",
+    "dotenv": "^16.4.5"
+  }
+}
